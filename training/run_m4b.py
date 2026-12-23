@@ -63,8 +63,8 @@ CHECKPOINT = pathlib.Path("models/deberta-babe/model.safetensors")
 # this runner rewrites it, and that must not force a 12-minute rescore.
 FINGERPRINT_FILES = ("model.onnx", "model.onnx.data", "tokenizer.json")
 NOTE = (
-    "temperature fitted on BABE fold 1 (n=883) by NLL; ECE on BASIL test is in the "
-    "README; babe_fold0_f1_macro belongs to a single checkpoint, not the 25-run mean "
+    "temperature fitted on BABE fold 1 (n=883) by NLL; ECE on BASIL test is in "
+    "docs/results.md; babe_fold0_f1_macro belongs to a single checkpoint, not the 25-run mean "
     "of 0.8477 +/- 0.0277 that M2 reports."
 )
 

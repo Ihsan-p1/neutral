@@ -9,7 +9,7 @@
     "lo": 0.027095227001914548,
     "hi": 0.06173216701632608
   },
-  "note": "temperature fitted on BABE fold 1 (n=883) by NLL; ECE on BASIL test is in the README; babe_fold0_f1_macro belongs to a single checkpoint, not the 25-run mean of 0.8477 +/- 0.0277 that M2 reports.",
+  "note": "temperature fitted on BABE fold 1 (n=883) by NLL; ECE on BASIL test is in docs/results.md; babe_fold0_f1_macro belongs to a single checkpoint, not the 25-run mean of 0.8477 +/- 0.0277 that M2 reports.",
   "date": "2026-10-25",
   "commit": "513d99c"
 }
