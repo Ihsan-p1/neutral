@@ -55,6 +55,10 @@ python -m venv .venv
 .venv/Scripts/python.exe -m pytest -v                                        # 175 tests
 ```
 
+With the trained model, the page marks the biased sentences:
+
+![The page says 2 of 4 sentences are flagged as biased and highlights them in red](docs/img/ui.png)
+
 Python 3.13. On Linux or macOS replace `.venv/Scripts/python.exe` with `.venv/bin/python`.
 
 ## Data and licence
